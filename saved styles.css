@@ -1,0 +1,27 @@
+.error{
+    background-color: red;
+    color: whitesmoke;
+    border: 1px solid wheat;
+    padding: 10px;
+    margin: 0 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+    text-align: center;
+    display: none;
+    width: 95%;
+}
+.addedSuccessfully{
+    position: fixed;
+    bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: #7AB2B2;
+    color: #088395;
+    border: #09637E 2px solid ;
+    border-radius: 10px;
+    padding: 10px;
+    width: 40%;
+    height: 40px;
+}

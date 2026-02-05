@@ -1,0 +1,229 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <title>AlbaBaby</title>
+    </head>
+    <body>
+
+        <div class="headd">
+            <div class="header">
+                <div class="header-item">
+                    <i class="fa-solid fa-list" id="showList"></i>
+                </div>
+                <div class="header-item">AlbaBaby</div>
+                <div class="header-item">
+                    <i class="fa-solid fa-address-book"></i>
+                </div>
+            </div>
+            <div class="search-div-part">
+                <div class="search-div">
+                            <input type="number" 
+                            title="searchNumber" 
+                            placeholder="Saisissez un numéro de téléphone"
+                            class="searchInput"
+                            id="searchNumber">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+        </div>
+        
+        
+        
+        <div class="list-menu ">
+        
+            <div class="list-item">
+                <strong>Home</strong>
+                <i class="fa-solid fa-house"></i>
+            </div>
+            <div class="list-item">
+                <strong>Settings</strong>
+                <i class="fa-solid fa-gear"></i>
+            </div>
+            <div class="list-item">
+                <strong>Theme</strong>
+                <i class="fa-solid fa-moon"></i>
+            </div>
+            <a 
+            href="https://elyassaa.github.io/babyBag/" 
+            target="_blank"
+            title="Payement de "
+            rel="noopener noreferrer" 
+            class="list-item"
+            >
+            <strong>Baby Bag</strong>
+            <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+            
+            <a 
+            href="https://elyassaa.github.io/dhd/" 
+            target="_blank"
+            title="Payement de "
+            rel="noopener noreferrer" 
+            class="list-item"
+            >
+            <strong>Livraison</strong>
+            <i class="fa-solid fa-truck"></i>
+            </a>
+
+            <div
+            href="https://elyassaa.github.io/dhd/" 
+            title="Payement de "
+            rel="noopener noreferrer" 
+            class="list-item"
+            id="contactButton"
+            >
+            <strong>Contact</strong>
+            <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            
+            <div class="contact-div ">
+                <a class="contact-item" href="tel:+213776862138">
+                    <i class="fa-solid fa-phone"></i>
+                    <strong>Phone</strong>
+                </a>
+                <a class="contact-item" href="https://wa.me/+213776862138">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <strong>Whatsapp</strong>
+
+                </a>
+
+                <a class="contact-item" href="https://www.instagram.com/albababy_22" >
+                    <i class="fa-brands fa-instagram"></i>
+                    <strong>Instagram</strong>
+                </a>
+                <a class="contact-item" href="https://www.tiktok.com/@albababy22?_r=1&_t=ZS-93fHVDkLS7D">
+                    <i class="fa-brands fa-tiktok"></i>
+                    <strong>TikTok</strong>
+                </a>
+                <a class="contact-item" href="https://maps.app.goo.gl/z4hjdTNCbQHTUvwv9">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <strong>Adress</strong>
+                </a>
+
+
+            </div>
+
+
+        
+        </div>
+        <div class="main-div">
+            <div class="container">
+                
+
+                <div class="numbersDiv"> 
+
+                    <div class="userData">
+                        <strong class="userName">Elyassaa</strong>
+                        <p class="phoneNumber">0676064034</p>
+                        <div class="param">
+                            <i class="fa-solid fa-phone param-element" id="callNumber"></i>
+                            <i class="fa-solid fa-pen-to-square param-element" id="editContact"></i>
+                            <input type="text" title="copy" id="hiddenCopyInput" >
+                        </div>
+                        <div class="delete">
+                            <i class="fa-solid fa-trash-can" id="deleteContact"></i>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="addedSuccessfully">
+                <i class="fa-solid fa-check addSec"></i>
+                <strong>
+                    Contact ajouté avec succès
+                </strong>
+            </div>
+            <div class="askToDelete">
+                <strong class="">Voulez-vous supprimer ce numéro ?</strong>
+                <div >
+                    <button class="askToDeleteButton" id="annulerAction">Annuler</button>
+                    <button class="askToDeleteButton" id="deleteAction">supprimer</button>
+                </div>
+
+            </div>
+        </div>
+
+        <form class="newNumber-div">
+            <i class="fa-regular fa-circle-xmark exit" id="exitButton"></i>      
+            <label for="newNumber"><strong>Numéro de téléphone:</strong></label>
+            <input  required
+            type="number" 
+            title="newNumber" 
+            id="inputNumber"
+            placeholder="Ajouter un numéro .. "
+            class="newNumber">
+
+            <label for="newName"><strong>Nom:</strong></label>
+            <input type="text" 
+            title="newName" 
+            id="inputName"
+            placeholder="Inserer le nom .. "
+            class="newNumber">
+            <div class="error">
+                Il faut insérer au moins 10 chiffres pour le numéro de téléphone.       
+            </div>
+
+            <button type="submit" class="submitButton"
+            id="submitButton">Ajouter</button>
+
+        </form>
+
+                
+                <i class="fa-solid fa-circle-plus addNumberButton" id="addNumberButton" ></i>
+<div class="edit-modal">
+  <div class="edit-modal-content">
+    <i class="fa-regular fa-circle-xmark exit" id="exitEditButton"></i>
+    <h3>Modifier le Contact</h3>
+    
+    <div class="edit-form">
+      <div class="form-group">
+        <label for="editName"><strong>Nom:</strong></label>
+        <input type="text" 
+               id="editName"
+               placeholder="Nom du contact"
+               class="edit-input">
+      </div>
+      
+      <div class="form-group">
+        <label for="editPhone"><strong>Numéro:</strong></label>
+        <input type="text" 
+               id="editPhone"
+               placeholder="Numéro de téléphone"
+               class="edit-input">
+      </div>
+      
+      <div class="edit-error error">
+        Il faut insérer au moins 10 chiffres pour le numéro de téléphone.
+      </div>
+      
+      <div class="edit-buttons">
+        <button type="button" class="edit-cancel-btn" id="cancelEdit">
+          Annuler
+        </button>
+        <button type="button" class="edit-save-btn" id="saveEdit">
+          Enregistrer
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+        <script src="js/storage.js"></script>
+        <script src="js/utils.js"></script>
+        <script src="js/crud.js"></script>
+        <script src="js/script.js"></script>
+                
+    </body>
+    </html>
